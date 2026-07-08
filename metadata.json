@@ -1,0 +1,6 @@
+{
+  "name": "Peak Up",
+  "description": "Napredna fitnes aplikacija z BMI kalkulatorjem, sledenjem dvigom in spancu ter privlačno gamifikacijo.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
